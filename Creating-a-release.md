@@ -14,6 +14,8 @@ Next, update the following files with the new versions:
 Updating the default release in the Makefiles is probably a good idea too:
 * [Makefile](https://github.com/analogdevicesinc/TransceiverToolbox/blob/master/CI/scripts/Makefile)
 
+Update the [CI configuration](https://github.com/analogdevicesinc/TransceiverToolbox/blob/master/.gitlab-ci.yml) to change the MATLAB and/or vivado release if applicable.
+
 Create a (squashed) merge commit into master.
 
 Finally, tag this merged commit to create a release with an annotated tag. Once CI finished, copy the generated MLTBX files to the release page. Update the release notes to match others if necessary.
