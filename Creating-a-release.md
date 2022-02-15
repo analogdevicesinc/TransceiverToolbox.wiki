@@ -14,7 +14,7 @@ Next, update the following files with the new versions:
 Updating the default release in the Makefiles is probably a good idea too:
 * [Makefile](https://github.com/analogdevicesinc/TransceiverToolbox/blob/master/CI/scripts/Makefile)
 
-Update the [CI configuration](https://github.com/analogdevicesinc/TransceiverToolbox/blob/master/.gitlab-ci.yml) to change the MATLAB and/or vivado release if applicable.
+Update the [CI configuration](https://github.com/analogdevicesinc/TransceiverToolbox/blob/master/Jenkinsfile) to change the MATLAB and/or vivado release if applicable.
 
 Update README if necessary to newer tool versions
 
