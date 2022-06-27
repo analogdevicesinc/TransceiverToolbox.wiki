@@ -1,6 +1,6 @@
 # Creating a release
 
-First, create a maintenance branch from master for the currently supported release if changing MATLAB supported versions.
+First, create a maintenance branch from master for the currently supported release if changing MATLAB-supported versions (R20XXx).
 
 Next, create a new branch for this next release where changes will go.
 
@@ -20,4 +20,4 @@ Update README if necessary to newer tool versions
 
 Create a (squashed) merge commit into master.
 
-Finally, tag this merged commit to create a release with an annotated tag. Once CI finished, copy the generated MLTBX files to the release page. Update the release notes to match others if necessary.
+Finally, tag this merged commit to create a release with an annotated tag. Once CI is finished, copy the generated MLTBX file(s) (and apps) to the release page. Update the release notes to match others if necessary.
